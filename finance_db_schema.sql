@@ -1,5 +1,4 @@
 -- Personal Finance Manager Database Schema for DuckDB
--- CS4470 Capstone Project - Fall 2025
 
 -- ============================================================================
 -- USER PROFILES
